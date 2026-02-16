@@ -1,3 +1,6 @@
 Terraform Infrastructure v1
 Added Azure VM configuration
+
 Main branch update to infrastructure
+Added new subnet configuration
+
